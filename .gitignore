@@ -1,0 +1,4 @@
+# Derleme ciktilari / onbellemeler
+*.pyc
+__pycache__/
+assets/_tmp_*.png

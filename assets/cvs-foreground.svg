@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  CvS Software - Perde urun isareti (perde + isik), saydam zemin.
+  Adaptive icon "foreground" ve eski surum mipmap'leri bu dosyadan uretilir.
+  Tam logo (zeminli): cvs-logo.svg
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="cvsBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF0CE"/>
+      <stop offset="0.4" stop-color="#FFC978"/>
+      <stop offset="1" stop-color="#F0962A"/>
+    </linearGradient>
+    <linearGradient id="cvsPanelL" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0" stop-color="#0B7F9B"/>
+      <stop offset="0.5" stop-color="#13AFC4"/>
+      <stop offset="1" stop-color="#41DCE6"/>
+    </linearGradient>
+    <linearGradient id="cvsPanelR" x1="1" y1="0" x2="0" y2="0.3">
+      <stop offset="0" stop-color="#0B7F9B"/>
+      <stop offset="0.5" stop-color="#13AFC4"/>
+      <stop offset="1" stop-color="#41DCE6"/>
+    </linearGradient>
+    <radialGradient id="cvsHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFC978" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#FFC978" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FFC978" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cvsRod" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE2A8"/>
+      <stop offset="1" stop-color="#D98F24"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(54,54) scale(0.184358) translate(-256.0,-256.5)">
+
+  <!-- Isik huzmesi (perdenin arasindan gorunen) -->
+  <path fill="url(#cvsBeam)" d="M236 140 L276 140
+    C276 218 312 242 300 300
+    C292 338 274 342 272 392
+    L240 392
+    C238 342 220 338 212 300
+    C200 242 236 218 236 140 Z"/>
+
+  <!-- Sol perde paneli -->
+  <path fill="url(#cvsPanelL)" d="M116 140 L236 140
+    C236 218 200 242 212 300
+    C220 338 238 342 240 392
+    C200 406 150 378 116 394 Z"/>
+
+  <!-- Sag perde paneli -->
+  <path fill="url(#cvsPanelR)" d="M396 140 L276 140
+    C276 218 312 242 300 300
+    C292 338 274 342 272 392
+    C314 406 362 378 396 394 Z"/>
+
+  <!-- Kumas katlari -->
+  <g stroke="#9BF1F8" stroke-opacity="0.28" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M152 152 C146 220 146 300 152 376"/>
+    <path d="M194 150 C188 220 188 300 194 378"/>
+    <path d="M360 152 C366 220 366 300 360 376"/>
+    <path d="M318 150 C324 220 324 300 318 378"/>
+  </g>
+
+  <!-- Isik halesi -->
+  <ellipse cx="256" cy="262" rx="150" ry="168" fill="url(#cvsHalo)"/>
+
+  <!-- Perde askisi -->
+  <rect x="92" y="116" width="328" height="15" rx="7.5" fill="url(#cvsRod)"/>
+  <circle cx="92" cy="123.5" r="15" fill="url(#cvsRod)"/>
+  <circle cx="420" cy="123.5" r="15" fill="url(#cvsRod)"/>
+  </g>
+</svg>

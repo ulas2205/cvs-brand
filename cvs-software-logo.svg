@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  CvS Software - marka isareti (master)
+  Konsept: tek kalemde "CvS" monogramı (monoline / terminal hissi).
+  Yazılım evi kimligi: derin indigo zemin + beyaz monogram + turkuaz vurgu.
+  Perde (curtain) gorseli Perde urunlerinin (Perde Mobile / Perde Linux) ikonudur;
+  bu isaret CvS Software "cati" markasidir.
+  Cakisan "CVS" markalarindan (kirmizi CVS Health, turuncu cvs.fr) bilerek uzakta tutuldu.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="cvsBg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#222C6E"/>
+      <stop offset="0.55" stop-color="#131A44"/>
+      <stop offset="1" stop-color="#070A1C"/>
+    </linearGradient>
+    <linearGradient id="cvsAccent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7BF0F7"/>
+      <stop offset="1" stop-color="#17B3C8"/>
+    </linearGradient>
+    <radialGradient id="cvsGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2FC8DA" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2FC8DA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Zemin -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#cvsBg)"/>
+  <circle cx="256" cy="256" r="200" fill="url(#cvsGlow)"/>
+
+  <!-- Monogram: C -->
+  <path d="M 189.6 193.7 A 76 76 0 1 0 189.6 318.3"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.96"
+        stroke-width="34" stroke-linecap="round"/>
+
+  <!-- Monogram: v (turkuaz vurgu) -->
+  <path d="M 246 190 L 290 322 L 334 190"
+        fill="none" stroke="url(#cvsAccent)"
+        stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Monogram: S -->
+  <path d="M 442 218 A 30 30 0 1 0 382 218 C 382 260 442 252 442 294 A 30 30 0 1 1 382 294"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.96"
+        stroke-width="34" stroke-linecap="round"/>
+</svg>
